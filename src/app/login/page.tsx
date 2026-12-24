@@ -3,9 +3,10 @@
 import React, { useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { Disc3, LogIn } from "lucide-react";
+import { LogIn } from "lucide-react";
 import { Button, Card, Input } from "@/components/ui/primitives";
 import { useToast } from "@/components/providers/toast-provider";
+import { HitrideLogo } from "@/components/shared/hitride-logo";
 
 export default function LoginPage() {
   const router = useRouter();
@@ -44,11 +45,8 @@ export default function LoginPage() {
     <main className="min-h-screen flex items-center justify-center p-4">
       <Card className="w-full max-w-md space-y-6 p-7">
         <div className="text-center space-y-2">
-          <Link href="/" className="inline-flex items-center gap-2 font-bold text-xl">
-            <span className="h-9 w-9 rounded-xl bg-gradient-to-br from-violet-600 to-blue-600 flex items-center justify-center text-white">
-              <Disc3 className="h-5 w-5" />
-            </span>
-            HITRIDE
+          <Link href="/" className="inline-flex justify-center">
+            <HitrideLogo size="lg" />
           </Link>
           <h1 className="text-2xl font-bold">Sign in to your account</h1>
           <p className="text-sm opacity-70">Your playlists, ready to ride.</p>

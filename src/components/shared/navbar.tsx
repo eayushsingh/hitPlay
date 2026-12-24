@@ -2,9 +2,10 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
-import { Car, Compass, Disc3, Menu, Moon, Sun, X } from "lucide-react";
+import { Car, Compass, Menu, Moon, Sun, X } from "lucide-react";
 import { useTheme } from "@/components/providers/theme-provider";
 import { Button } from "@/components/ui/primitives";
+import { HitrideLogo } from "@/components/shared/hitride-logo";
 
 export function Navbar({
   isAuthenticated = false,
@@ -19,11 +20,8 @@ export function Navbar({
   return (
     <header className="sticky top-0 z-40 backdrop-blur-xl border-b border-white/10 bg-[#060914]/80 dark:bg-[#060914]/80">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
-        <Link href="/" className="flex items-center gap-2.5 font-bold text-lg tracking-tight">
-          <span className="h-9 w-9 rounded-xl bg-gradient-to-br from-violet-600 to-blue-600 flex items-center justify-center text-white shadow-lg shadow-violet-600/30">
-            <Disc3 className="h-5 w-5" />
-          </span>
-          <span>HITRIDE</span>
+        <Link href="/">
+          <HitrideLogo size="md" />
         </Link>
 
         <nav className="hidden md:flex items-center gap-6 text-sm font-medium">

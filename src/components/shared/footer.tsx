@@ -1,17 +1,12 @@
 import Link from "next/link";
-import { Disc3 } from "lucide-react";
+import { HitrideLogo } from "@/components/shared/hitride-logo";
 
 export function Footer() {
   return (
     <footer className="border-t border-white/10 mt-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 py-12 grid grid-cols-1 md:grid-cols-4 gap-8 text-sm">
         <div className="space-y-3">
-          <div className="flex items-center gap-2 font-bold text-base">
-            <span className="h-8 w-8 rounded-lg bg-gradient-to-br from-violet-600 to-blue-600 flex items-center justify-center text-white">
-              <Disc3 className="h-4 w-4" />
-            </span>
-            HITRIDE
-          </div>
+          <HitrideLogo size="sm" />
           <p className="opacity-70 text-xs leading-relaxed">
             Your Music. Your Ride. Your Vibe. All your favorite playlists in one
             beautiful place, one tap away.

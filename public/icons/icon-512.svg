@@ -1,12 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
-  <rect width="512" height="512" rx="112" fill="#060914"/>
-  <rect x="36" y="36" width="440" height="440" rx="96" fill="url(#g)"/>
-  <circle cx="256" cy="256" r="120" stroke="#fff" stroke-width="24"/>
-  <circle cx="256" cy="256" r="36" fill="#fff"/>
+<svg viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="g" x1="36" y1="36" x2="476" y2="476" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#8B5CF6"/>
-      <stop offset="1" stop-color="#3B82F6"/>
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="55%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
     </linearGradient>
   </defs>
+  <rect width="512" height="512" rx="112" fill="#060914"/>
+  <rect x="36" y="36" width="440" height="440" rx="104" fill="url(#g)"/>
+  <circle cx="256" cy="256" r="134" stroke="white" stroke-opacity="0.92" stroke-width="26"/>
+  <path d="M122 256H182M330 256H390" stroke="white" stroke-opacity="0.55" stroke-width="20" stroke-linecap="round"/>
+  <path d="M226 196C226 187.2 235.6 181.8 243.4 186.4L328 236.4C335.4 240.8 335.4 251.6 328 256L243.4 306C235.6 310.6 226 305.2 226 296.4V196Z" fill="white"/>
 </svg>

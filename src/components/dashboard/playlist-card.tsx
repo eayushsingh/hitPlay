@@ -44,6 +44,13 @@ export function PlaylistCard({
     }).catch(() => {});
   };
 
+  const tracks = playlist.tracks || [];
+  const newestTrack =
+    tracks.length > 0 && (playlist.trackOrder || "bottom_to_top") === "bottom_to_top"
+      ? tracks[tracks.length - 1]
+      : null;
+  const launchUrl = newestTrack ? newestTrack.url : playlist.externalUrl;
+
   return (
     <>
       <Card className="flex flex-col justify-between gap-4 hover:border-violet-500/30 transition-all">
@@ -62,9 +69,11 @@ export function PlaylistCard({
               )}
             </div>
             <div className="flex items-center justify-between text-white">
-              <span className="text-xs opacity-90">YouTube Playlist</span>
+              <span className="text-xs opacity-90">
+                {tracks.length > 0 ? `${tracks.length} tracks · Newest 1st` : "YouTube Playlist"}
+              </span>
               <a
-                href={playlist.externalUrl}
+                href={launchUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={handleOpenExternal}

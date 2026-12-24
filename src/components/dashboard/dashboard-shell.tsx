@@ -6,7 +6,6 @@ import { usePathname, useRouter } from "next/navigation";
 import {
   Car,
   Compass,
-  Disc3,
   FolderHeart,
   Heart,
   Home,
@@ -23,6 +22,7 @@ import {
   X,
 } from "lucide-react";
 import { useTheme } from "@/components/providers/theme-provider";
+import { HitrideLogo } from "@/components/shared/hitride-logo";
 import { cn } from "@/lib/utils";
 import type { PublicProfile } from "@/types/domain";
 
@@ -59,11 +59,8 @@ export function DashboardShell({
     <div className="flex flex-col h-full p-4 justify-between">
       <div className="space-y-6">
         <div className="flex items-center justify-between px-2">
-          <Link href="/" className="flex items-center gap-2.5 font-bold text-lg">
-            <span className="h-8 w-8 rounded-xl bg-gradient-to-br from-violet-600 to-blue-600 flex items-center justify-center text-white">
-              <Disc3 className="h-4 w-4" />
-            </span>
-            HITRIDE
+          <Link href="/">
+            <HitrideLogo size="sm" />
           </Link>
           <button
             type="button"
@@ -154,9 +151,8 @@ export function DashboardShell({
 
       {/* Mobile Top Bar */}
       <header className="md:hidden sticky top-0 z-30 flex items-center justify-between px-4 h-14 border-b border-white/10 surface-card rounded-none">
-        <Link href="/dashboard" className="flex items-center gap-2 font-bold">
-          <Disc3 className="h-5 w-5 text-violet-400" />
-          HITRIDE
+        <Link href="/dashboard">
+          <HitrideLogo size="sm" />
         </Link>
         <div className="flex items-center gap-2">
           <Link
