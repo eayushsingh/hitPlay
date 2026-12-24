@@ -1,12 +1,12 @@
 @import "tailwindcss";
 
 :root {
-  --bg-primary: #060914;
-  --bg-surface: #0d1224;
-  --bg-elevated: #141b33;
-  --text-primary: #f8fafc;
-  --text-muted: #94a3b8;
-  --border-subtle: rgba(148, 163, 184, 0.14);
+  --bg-primary: #050507;
+  --bg-surface: #0b0b0f;
+  --bg-elevated: #141419;
+  --text-primary: #fafafa;
+  --text-muted: #9ca3af;
+  --border-subtle: rgba(255, 255, 255, 0.08);
   --accent-purple: #8b5cf6;
   --accent-blue: #3b82f6;
 }
@@ -30,7 +30,7 @@ html.light {
 body {
   background-color: var(--bg-primary);
   color: var(--text-primary);
-  font-family: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", system-ui, sans-serif;
 }
 
 .surface-card {
